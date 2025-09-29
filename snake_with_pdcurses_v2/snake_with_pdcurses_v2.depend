@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1750454933 source:c:\users\tyrone\documents\code_block_projects\c\console_app\pdcurses\snake_with_pdcurses_v2\snake_with_pdcurses_v2\main.c
+	<stdio.h>
+	<conio.h>
+	<stdlib.h>
+	<time.h>
+	<curses.h>
+
+1750081349 c:\users\tyrone\downloads\libs\pdcurses\pdcurses-3.9\pdcurses-3.9\curses.h
+	<stdarg.h>
+	<stddef.h>
+	<stdio.h>
+	<wchar.h>
+	<stdbool.h>
+
